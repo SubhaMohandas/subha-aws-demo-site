@@ -1,0 +1,6 @@
+.vscode/
+.eclipse/
+*.lesshst
+.config/
+*.lock
+*.tmp
